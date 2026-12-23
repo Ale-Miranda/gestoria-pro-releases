@@ -1,13 +1,13 @@
 {
-  "name": "GestoríaPro — Presupuestos Automotor",
-  "short_name": "GestoríaPro",
-  "description": "Presupuestos profesionales de gestoría y mandataría automotor con exportación a PDF y uso offline.",
+  "name": "RadicaPro — Gestión Registral Automotor",
+  "short_name": "RadicaPro",
+  "description": "Software de gestión registral automotor para mandatarios: presupuestos en PDF, carpetas, asientos y turnos con uso offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#F4F6FA",
-  "theme_color": "#FFFFFF",
+  "background_color": "#F8FAFD",
+  "theme_color": "#0D1B2A",
   "lang": "es-AR",
   "icons": [
     {
